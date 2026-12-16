@@ -5,9 +5,47 @@ stores:
   - name: Walmart
     type: walmart
     min_margin: 0.25
+    store_ids:
+      - id: 1234
+        address: "5200 Harrison Ave, Cincinnati, OH 45211"
+        distance_mi: 7.2
+      - id: 1235
+        address: "3001 Dixie Hwy, Cincinnati, OH 45208"
+        distance_mi: 4.1
+      - id: 1236
+        address: "5500 Wooster Pike, Cincinnati, OH 45247"
+        distance_mi: 5.8
+      - id: 1237
+        address: "11200 Reading Rd, Cincinnati, OH 45241"
+        distance_mi: 3.4
+
   - name: Target
     type: target
     min_margin: 0.30
+    store_ids:
+      - id: 0011
+        address: "5000 Ridge Ave, Cincinnati, OH 45213"
+        distance_mi: 6.5
+      - id: 0012
+        address: "11200 Reading Rd, Cincinnati, OH 45241"
+        distance_mi: 3.4
+      - id: 0023
+        address: "6200 Plainfield Rd, Hamilton, OH 45013"
+        distance_mi: 14.2
+
   - name: Home Depot
     type: homedepot
     min_margin: 0.30
+    store_ids:
+      - id: 1234
+        address: "5500 Wooster Pike, Cincinnati, OH 45247"
+        distance_mi: 5.8
+      - id: 1235
+        address: "3001 Dixie Hwy, Cincinnati, OH 45208"
+        distance_mi: 4.1
+      - id: 1236
+        address: "11200 Reading Rd, Cincinnati, OH 45241"
+        distance_mi: 3.4
+      - id: 1237
+        address: "5000 Ridge Ave, Cincinnati, OH 45213"
+        distance_mi: 6.5
