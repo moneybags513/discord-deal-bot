@@ -1,22 +1,16 @@
+zip_center: "45242"
+radius_miles: 15
+
 stores:
-  - name: Walmart Clearance
-    url: https://www.walmart.com/c/clearance
-    selectors:
-      item: "[data-testid='product-title']"
-      price: "span[data-testid='price-current']"
-    clearance_keywords: ["Clearance","Rollback"]
+  - name: Walmart
+    type: walmart
+    clearance_path: "/c/clearance"
     min_margin: 0.25
-  - name: Home Depot Clearance
-    url: https://www.homedepot.com/b/Clearance/N-5yc1v
-    selectors:
-      item: "div[data-testid='product-card'] a[data-testid='product-title-link']"
-      price: "div[data-testid='price-current']"
-    clearance_keywords: ["Clearance"]
+  - name: Target
+    type: target
+    clearance_path: "/c/clearance/-/N-5xtg5"
     min_margin: 0.30
-  - name: Target Clearance
-    url: https://www.target.com/c/clearance/-/N-5xtg5
-    selectors:
-      item: "[data-test='product-card'] [data-test='product-title']"
-      price: "[data-test='current-price']"
-    clearance_keywords: ["Clearance","Final Sale"]
+  - name: Home Depot
+    type: homedepot
+    clearance_path: "/b/Clearance/N-5yc1v"
     min_margin: 0.30
