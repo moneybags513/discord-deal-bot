@@ -4,13 +4,10 @@ radius_miles: 15
 stores:
   - name: Walmart
     type: walmart
-    clearance_path: "/c/clearance"
     min_margin: 0.25
   - name: Target
     type: target
-    clearance_path: "/c/clearance/-/N-5xtg5"
     min_margin: 0.30
   - name: Home Depot
     type: homedepot
-    clearance_path: "/b/Clearance/N-5yc1v"
     min_margin: 0.30
