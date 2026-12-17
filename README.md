@@ -1,1 +1,1 @@
-# discord-deal-bot
+resale-deals-bot
